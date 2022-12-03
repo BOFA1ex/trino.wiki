@@ -4,11 +4,7 @@ Appending etc/config.properties, using like below:
 * experimental.dynamic-catalog.request-queue-capacity `[default:200]` 
 * experimental.dynamic-catalog.request-dispatch-delay `[default:PT5S]` 
 
-Note: request-dispatch-delay using duration type to parse it.
-
-More detail, see `java.util.Duration`
-
-The leading plus/minus sign, and negative values for other units are not part of the ISO-8601 standard.
+Note: `request-dispatch-delay` using `java.util.Duration` type to parse it.
 
 Examples:
 <pre>
