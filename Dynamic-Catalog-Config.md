@@ -1,7 +1,7 @@
 # Properties
-* `[default:false]` experimental.dynamic-catalog.enable
-* `[default:200]` experimental.dynamic-catalog.request-queue-capacity
-* `[default:PT5S]` experimental.dynamic-catalog.request-dispatch-delay
+* experimental.dynamic-catalog.enable `[default:false]` 
+* experimental.dynamic-catalog.request-queue-capacity `[default:200]` 
+* experimental.dynamic-catalog.request-dispatch-delay `[default:PT5S]` 
 
 Note: request-dispatch-delay using duration type to parse it.
 
