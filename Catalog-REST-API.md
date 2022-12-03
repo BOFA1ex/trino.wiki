@@ -1,4 +1,4 @@
-**Catalog List**
+### Query Catalog List
 
 `GET /v1/catalog`
 ```json
@@ -8,3 +8,8 @@
    "catalog_2",
    "catalog_3"
 ]
+
+### Create Catalog
+
+
+### Delete Catalog
