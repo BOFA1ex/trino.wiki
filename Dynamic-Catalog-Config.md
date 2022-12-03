@@ -1,4 +1,5 @@
 # Properties
+Appending etc/config.properties, using like below:
 * experimental.dynamic-catalog.enable `[default:false]` 
 * experimental.dynamic-catalog.request-queue-capacity `[default:200]` 
 * experimental.dynamic-catalog.request-dispatch-delay `[default:PT5S]` 
