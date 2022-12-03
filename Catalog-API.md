@@ -1,4 +1,4 @@
-### Query Catalog List
+# Query Catalog List
 
 `GET /v1/catalog`
 ```json
@@ -10,7 +10,7 @@
 ]
 ```
 
-### Create Catalog
+# Create Catalog
 
 `POST /v1/catalog/{catalogName}`
 ```json
@@ -21,5 +21,5 @@
 }
 ```
 
-### Delete Catalog
+# Delete Catalog
 `DELETE /v1/catalog/{catalogName}`
